@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data, checkpoints and logs produced by training
+data/
+checkpoints/
+*.pt
+*.pth
+runs/
+results/**/seed_*
+
+# Local environment and secrets
+.env
+*.env
+hosts.env
+.venv/
+venv/
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
