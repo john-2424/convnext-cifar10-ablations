@@ -101,7 +101,7 @@ plots/                 learning curves (5 PNGs)
 - A. Krizhevsky, "Learning Multiple Layers of Features from Tiny Images," 2009 (CIFAR-10).
 - Built with PyTorch, torchvision and matplotlib.
 
-Designed and led by Shrikrishna Rajule. Graduate course project, Fall 2025.
+Designed and led by Shrikrishna Rajule.
 
 ## License
 
